@@ -1,4 +1,4 @@
-# Recovery Projects
+# Recovery Projects (scripts)
 
 A collection of recovered projects.
 
