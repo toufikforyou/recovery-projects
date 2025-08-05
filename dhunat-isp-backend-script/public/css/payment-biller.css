@@ -1,0 +1,46 @@
+div.payment-from {
+  width: 98%;
+  margin: auto;
+  margin-top: 20px;
+  padding: 15px 10px;
+  border-radius: 3px;
+}
+div.payment-details {
+  width: 100%;
+  transition: 0.4s ease-in-out;
+}
+div.payment-header {
+  text-align: center;
+  background: #00abc7;
+  border-radius: 5px;
+}
+div.payment-header h3 {
+  color: white;
+  padding: 10px;
+  text-transform: uppercase;
+  font-size: 20px;
+}
+div.payment-in-out {
+  width: 100%;
+  overflow: hidden;
+  text-align: center;
+  font-weight: 600;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+}
+.one-biler {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  border: 1px solid;
+  border-radius: 5px;
+  background: black;
+  color: white;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.biller_info li {
+  list-style: none;
+}
